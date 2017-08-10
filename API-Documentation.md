@@ -1,6 +1,9 @@
 This API will allow setting hierarchy's
 
 # Set Hierarchys
+
+## setHierarchys():
+    Purpose of introduce to this method is to set the user in the hierarchy.
 ```http
 POST /index.php?option=com_api&app=hierarchy&resource=hierarchy
 ```
@@ -8,11 +11,10 @@ POST /index.php?option=com_api&app=hierarchy&resource=hierarchy
 ## Request Params
 | Param Name       | Mandatory | Comments |
 | ---------------- | --------- |--------- |
-|  content_id      | YES`*`    | This annotation interact with this content id|
-| type             | YES       | E.g collaborator, reviewer|
-|   url            | YES`*`    | This refers to content|
-|   element        | YES`*`    | This refers to content|
-|   element_id     | YES`*`    | This refers to content |
+| user_id          | YES`*`    | This annotation interact with this content id|
+| reports_to       | YES       | E.g collaborator, reviewer|
+| context          | YES`*`    | This refers to content|
+| context_id       | YES`*`    | This refers to content|
 
 
 > (`*`)Note: 
