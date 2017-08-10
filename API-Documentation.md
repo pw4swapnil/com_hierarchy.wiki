@@ -30,46 +30,6 @@ POST /index.php?option=com_api&app=hierarchy&resource=hierarchy
 | data.results | Array containing a single [Annotation Object](#annotation-object-structure) in case of success. Empty array in case of failure. |
 
 ### Annotation Object Structure
-**`Deprecated Response`**
-```json
-{
-    "err_msg": "",
-    "err_code": "",
-    "response_id": "",
-    "api": "",
-    "version": "",
-    "data": {
-        "result": {
-            "data": {
-                "results": {
-                    "id": "",
-                    "ordering": "",
-                    "state": "",
-                    "user_id": "",
-                    "content_id": "",
-                    "annotation": "",
-                    "privacy": "0",
-                    "annotation_date": "",
-                    "parent_id": "",
-                    "note": "",
-                    "user": {
-                        "id": "",
-                        "name": "",
-                        "profile_link": "",
-                        "avatar": ""
-                    },
-                    "annotation_html": "",
-                    "is_mine": "",
-                    "annotation_id": ""
-                },
-                "total": ""
-            },
-            "success": ""
-        }
-    }
-}
-```
-
 **Ideal Response**
 ```json
 {  
