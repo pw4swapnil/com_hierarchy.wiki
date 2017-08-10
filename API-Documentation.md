@@ -13,17 +13,10 @@ POST /index.php?option=com_api&app=jlike&resource=annotations
 |   url            |                  |            | YES`*`    | This refers to content|
 |   element        | client           |            | YES`*`    | This refers to content|
 |   element_id     |                  |            | YES`*`    | This refers to content |
-|   content_title  |                  |            | NO        | This refers to content |
-|   content_img    |                  |            | NO        | This refers to content |
-| annotation_id    | annotation_id    |            | NO        | Used to update an existing annotation |
-|  annotation      | annotation       |            | YES       | Actual annotation / comment|
-|   parent_id      | parent_id        |            | NO        | If current annotation/comment has parent annotation/ comment|
-| state            | state            |            | NO        | 0/1 for unpublish or publish annotation|
 
 > (`*`)Note: 
 1. 'content_id' is required, if 'URL' ,'element' and 'element_id' are blank.
 2. Param 'URL' is required, if 'element' and 'element id' is blank vice versa.
-
 
 ## Response
 
