@@ -32,15 +32,8 @@ POST /index.php?option=com_api&app=hierarchy&resource=hierarchy
 {  
    "data":{  
       "results":{  
-         "annotation_id":"",
-         "ordering":"",
-         "state":"",
          "user_id":"",
          "content_id":"",
-         "annotation":"",
-         "privacy":"0",
-         "annotation_date":"",
-         "parent_id":"",
          "note":"",
          "user":{  
             "id":"",
@@ -79,21 +72,14 @@ POST /index.php?option=com_api&app=hierarchy&resource=hierarchy
 | message | error message in case success is false  |
 | data.results | Array containing a single [hierarchy tree object](#hierarchy-tree-object-structure) in the case of success. Empty array in case of failure. |
 
-### Hierarchy Tree Object Structure
+### Hierarchy Object Structure
 **Ideal Response**
 ```json
 {  
    "data":{  
       "results":{  
-         "annotation_id":"",
-         "ordering":"",
-         "state":"",
          "user_id":"",
          "content_id":"",
-         "annotation":"",
-         "privacy":"0",
-         "annotation_date":"",
-         "parent_id":"",
          "note":"",
          "user":{  
             "id":"",
@@ -133,21 +119,14 @@ POST /index.php?option=com_api&app=hierarchy&resource=hierarchy
 | message | error message in case success is false  |
 | data.results | Array containing a single [reportees object](#reportees-object-structure) in the case of success. Empty array in case of failure. |
 
-### Reports To Object Structure
+### Hierarchy Object Structure
 **Ideal Response**
 ```json
 {  
    "data":{  
       "results":{  
-         "annotation_id":"",
-         "ordering":"",
-         "state":"",
          "user_id":"",
          "content_id":"",
-         "annotation":"",
-         "privacy":"0",
-         "annotation_date":"",
-         "parent_id":"",
          "note":"",
          "user":{  
             "id":"",
