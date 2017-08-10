@@ -1,11 +1,11 @@
 This API will allow setting hierarchy's
 
 * # Set Hierarchy
-## setHierarchy():
-  Purpose of introduce to this method is to set the user in the hierarchy.
-```http
-POST /index.php?option=com_api&app=hierarchy&resource=hierarchy
-```
+  ## setHierarchy():
+    Purpose of introduce to this method is to set the user in the hierarchy.
+  ```http
+  POST /index.php?option=com_api&app=hierarchy&resource=hierarchy
+  ```
 
 ## Request Params
 | Param Name       | Mandatory | Comments |
