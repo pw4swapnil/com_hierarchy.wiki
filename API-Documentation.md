@@ -77,7 +77,7 @@ POST /index.php?option=com_api&app=hierarchy&resource=hierarchy
 | -------------- | ------- |
 | success | true/false |
 | message | error message in case success is false  |
-| data.results | Array containing a single [hierarchy object](#hierarchy-tree-object-structure) in the case of success. Empty array in case of failure. |
+| data.results | Array containing a single [hierarchy tree object](#hierarchy-tree-object-structure) in the case of success. Empty array in case of failure. |
 
 ### Hierarchy Tree Object Structure
 **Ideal Response**
