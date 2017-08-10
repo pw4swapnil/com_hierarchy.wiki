@@ -107,9 +107,9 @@ POST /index.php?option=com_api&app=hierarchy&resource=hierarchy
 }
 ```
 
-# Get Reportees
+# Get Reportees(Managers)
 ## getReportsTo():
-  Purpose of introduce this method is to show the managers in all the integrations which return managers object.
+  Purpose of introduce this method is to show the reportees(managers) in all the integrations which return reportees object.
 ```http
 POST /index.php?option=com_api&app=hierarchy&resource=hierarchy
 ```
