@@ -11,7 +11,7 @@ POST /index.php?option=com_api&app=hierarchy&resource=hierarchy
 | Param Name       | Mandatory | Comments |
 | ---------------- | --------- |--------- |
 | user_id          | YES`*`    | This defines user Id|
-| reports_to       | YES`*`    | This should let you know the reportees|
+| reports_to       | YES`*`    | This will let you know the reportees|
 | context          | NO        | This refers to define the context. E.g 'com_jticketing.event'|
 | context_id       | NO        | This refers to define the context_id. E.g '5'|
 
