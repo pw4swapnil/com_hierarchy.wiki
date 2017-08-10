@@ -17,9 +17,7 @@ POST /index.php?option=com_api&app=hierarchy&resource=hierarchy
 
 
 > (`*`)Note: 
-1. 'content_id' is required, if 'URL' ,'element' and 'element_id' are blank.
-2. Param 'URL' is required, if 'element' and 'element id' is blank vice versa.
-
+   Asterisk(*) shows required fields.
 ## Response
 
 | Response Param | Comment |
