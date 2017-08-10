@@ -7,4 +7,4 @@ Mark, Swapnil, Mary & Vaishali normally report to Vijay. However, Mary and Vaish
 
 ## **User Docs**
 ## **Technical Docs**
-   [1.API Documentaion](https://github.com/pw4swapnil/com_hierarchy/wiki/API-Doc)
+   [1.API Documentaion](https://github.com/pw4swapnil/com_hierarchy/wiki/API-Documentation)
