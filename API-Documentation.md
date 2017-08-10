@@ -2,17 +2,18 @@ This API will allow creating and reading comments
 
 # Create new annotation (Comment)
 ```http
-POST /index.php?option=com_api&app=jlike&resource=annotations
+POST /index.php?option=com_api&app=hierarchy&resource=hierarchy
 ```
 
 ## Request Params
-| Param Name (new) | Param Name (old) | Deprecated | Mandatory | Comments |
-| ---------------- | ---------------- | ---------- | --------- |--------- |
-|  content_id      | content_id       |            | YES`*`    | This annotation interact with this content id|
-| type             | type             |            | YES       | E.g collaborator, reviewer|
-|   url            |                  |            | YES`*`    | This refers to content|
-|   element        | client           |            | YES`*`    | This refers to content|
-|   element_id     |                  |            | YES`*`    | This refers to content |
+| Param Name (new) | Deprecated | Mandatory | Comments |
+| ---------------- | ---------- | --------- |--------- |
+|  content_id      |            | YES`*`    | This annotation interact with this content id|
+| type             |            | YES       | E.g collaborator, reviewer|
+|   url            |            | YES`*`    | This refers to content|
+|   element        |            | YES`*`    | This refers to content|
+|   element_id     |            | YES`*`    | This refers to content |
+
 
 > (`*`)Note: 
 1. 'content_id' is required, if 'URL' ,'element' and 'element_id' are blank.
