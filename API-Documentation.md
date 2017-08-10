@@ -15,9 +15,9 @@ POST /index.php?option=com_api&app=hierarchy&resource=hierarchy
 | context          | NO        | This refers to define the context. E.g 'com_jticketing.event'|
 | context_id       | NO        | This refers to define the context_id. E.g '5'|
 
+> (`*`)Note:
+     An asterisk(*) shows required fields.
 
-> (`*`)Note: 
-   Asterisk(*) shows required fields.
 ## Response
 
 | Response Param | Comment |
