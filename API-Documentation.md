@@ -74,7 +74,7 @@ GET /{{host}}/index.php?option=com_api&app=hierarchy&resource=hierarchy
 {  
    "data":{  
       "results":{  
-		   {
+		   [{
 	            "id": "1",
 		    "user_id": "310",
 		    "reports_to": "310",
@@ -112,7 +112,7 @@ GET /{{host}}/index.php?option=com_api&app=hierarchy&resource=hierarchy
 		    "modified_date": "2014-10-31 08:03:55",
 		    "state": "0",
 		    "note": ""
-		   },
+		   }]
                 }
           }
    }
