@@ -74,17 +74,19 @@ GET /{{host}}/index.php?option=com_api&app=hierarchy&resource=hierarchy
 {  
    "data":{  
       "results":{  
+         "id":"",
          "user_id":"",
-         "content_id":"",
-         "note":"",
-         "user":{  
-            "id":"",
-            "name":"",
-            "profile_link":"",
-            "avatar":""
+         "reports_to":"",
+         "context":"",
+         "context_id":"",
+         "created_by":"",
+         "modified_by":"",
+         "created_date":"",
+         "modified_date":"",
+         "state":"",
+         "note":""
          }
-      },
-      "total":""
+      }
    }
 }
 ```
@@ -118,17 +120,19 @@ GET /{{host}}/index.php?option=com_api&app=hierarchy&resource=hierarchy
 {  
    "data":{  
       "results":{  
+         "id":"",
          "user_id":"",
-         "content_id":"",
-         "note":"",
-         "user":{  
-            "id":"",
-            "name":"",
-            "profile_link":"",
-            "avatar":""
+         "reports_to":"",
+         "context":"",
+         "context_id":"",
+         "created_by":"",
+         "modified_by":"",
+         "created_date":"",
+         "modified_date":"",
+         "state":"",
+         "note":""
          }
-      },
-      "total":""
+      }
    }
 }
 ```
