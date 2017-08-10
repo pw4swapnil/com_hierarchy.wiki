@@ -4,3 +4,6 @@ The hierarchy management extension is a horizontal(Infrastructure) extension by 
 Here is a live example of how general and context specific hierarchy can be:
 
 Mark, Swapnil, Mary & Vaishali normally report to Vijay. However, Mary and Vaishali have been asked to additionally report to Parth in the special context of a 'Project A'.
+
+## **User Docs**
+## **Technical Docs**
