@@ -48,10 +48,10 @@ POST /index.php?option=com_api&app=hierarchy&resource=hierarchy
 ```
 
 # Get Hierarchy Tree
-## setHierarchyTree():
+## getHierarchyTree():
   Purpose of introduce this method is to get the user’s hierarchy tree from all the integrations which return users object.
 ```http
-POST /index.php?option=com_api&app=hierarchy&resource=hierarchy
+GET /index.php?option=com_api&app=hierarchy&resource=hierarchy
 ```
 
 ## Request Params
@@ -97,7 +97,7 @@ POST /index.php?option=com_api&app=hierarchy&resource=hierarchy
 ## getReportsTo():
   Purpose of introduce this method is to show the reportees(managers) in all the integrations which return reportees object.
 ```http
-POST /index.php?option=com_api&app=hierarchy&resource=hierarchy
+GET /index.php?option=com_api&app=hierarchy&resource=hierarchy
 ```
 
 ## Request Params
