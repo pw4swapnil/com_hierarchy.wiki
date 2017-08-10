@@ -1,9 +1,8 @@
 This API will allow setting hierarchy's
 
-# Set Hierarchys
-
-## setHierarchys():
-    Purpose of introduce to this method is to set the user in the hierarchy.
+# Set Hierarchy
+## setHierarchy():
+  Purpose of introduce to this method is to set the user in the hierarchy.
 ```http
 POST /index.php?option=com_api&app=hierarchy&resource=hierarchy
 ```
@@ -11,10 +10,10 @@ POST /index.php?option=com_api&app=hierarchy&resource=hierarchy
 ## Request Params
 | Param Name       | Mandatory | Comments |
 | ---------------- | --------- |--------- |
-| user_id          | YES`*`    | This annotation interact with this content id|
-| reports_to       | YES       | E.g collaborator, reviewer|
-| context          | YES`*`    | This refers to content|
-| context_id       | YES`*`    | This refers to content|
+| user_id          | YES`*`    | This defines user Id|
+| reports_to       | YES`*`    | This should let you know the reportees|
+| context          | NO        | This refers to define the context. E.g 'com_jticketing.event'|
+| context_id       | NO        | This refers to define the context_id. E.g '5'|
 
 
 > (`*`)Note: 
