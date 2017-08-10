@@ -106,3 +106,57 @@ POST /index.php?option=com_api&app=hierarchy&resource=hierarchy
    }
 }
 ```
+
+# Get Reportees
+## getReportsTo():
+  Purpose of introduce this method is to show the managers in all the integrations which return managers object.
+```http
+POST /index.php?option=com_api&app=hierarchy&resource=hierarchy
+```
+
+## Request Params
+| Param Name       | Mandatory | Comments |
+| ---------------- | --------- |--------- |
+| user_id          | YES`*`    | This defines user Id|
+| context          | NO        | This refers to define the context. E.g 'com_jticketing.event'|
+| context_id       | NO        | This refers to define the context_id. E.g '5'|
+| level            | NO        | This will let you know the tree level. E.g. level-1|
+
+> (`*`)Note:
+     An asterisk(*) shows required fields.
+
+## Response
+
+| Response Param | Comment |
+| -------------- | ------- |
+| success | true/false |
+| message | error message in case success is false  |
+| data.results | Array containing a single [reportees object](#reportees-object-structure) in the case of success. Empty array in case of failure. |
+
+### Reports To Object Structure
+**Ideal Response**
+```json
+{  
+   "data":{  
+      "results":{  
+         "annotation_id":"",
+         "ordering":"",
+         "state":"",
+         "user_id":"",
+         "content_id":"",
+         "annotation":"",
+         "privacy":"0",
+         "annotation_date":"",
+         "parent_id":"",
+         "note":"",
+         "user":{  
+            "id":"",
+            "name":"",
+            "profile_link":"",
+            "avatar":""
+         }
+      },
+      "total":""
+   }
+}
+```
