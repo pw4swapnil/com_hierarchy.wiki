@@ -56,7 +56,7 @@ POST /index.php?option=com_api&app=hierarchy&resource=hierarchy
 
 # Get Hierarchy Tree
 ## setHierarchyTree():
-  Purpose of introduce this method is to get the user’s hierarchy tree from all the integrations which retur users object.
+  Purpose of introduce this method is to get the user’s hierarchy tree from all the integrations which return users object.
 ```http
 POST /index.php?option=com_api&app=hierarchy&resource=hierarchy
 ```
@@ -77,9 +77,9 @@ POST /index.php?option=com_api&app=hierarchy&resource=hierarchy
 | -------------- | ------- |
 | success | true/false |
 | message | error message in case success is false  |
-| data.results | Array containing a single [hierarchy object](#hierarchy-object-structure) in the case of success. Empty array in case of failure. |
+| data.results | Array containing a single [hierarchy object](#hierarchy-tree-object-structure) in the case of success. Empty array in case of failure. |
 
-### Hierarchy Object Structure
+### Hierarchy Tree Object Structure
 **Ideal Response**
 ```json
 {  
