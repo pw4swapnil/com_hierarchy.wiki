@@ -1,6 +1,6 @@
 This API will allow setting hierarchy's
 
-# Set Hierarchy
+* # Set Hierarchy
 ## setHierarchy():
   Purpose of introduce to this method is to set the user in the hierarchy.
 ```http
