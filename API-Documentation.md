@@ -68,7 +68,7 @@ GET /{{host}}/index.php?option=com_api&app=hierarchy&resource=hierarchy
 | message | Error message in case success is false  |
 | data.results | Array containing a single [hierarchy tree object](#hierarchy-tree-object-structure) in the case of success. Empty array in case of failure. |
 
-### Hierarchy Object Structure
+### Hierarchy Tree Object Structure
 **Ideal Response**
 ```json
 {  
@@ -110,9 +110,9 @@ GET /{{host}}/index.php?option=com_api&app=hierarchy&resource=hierarchy
 | -------------- | ------- |
 | success | Boolean(true/false) |
 | message | Error message in case success is false  |
-| data.results | Array containing a single [reportees object](#reportees-object-structure) in the case of success. Empty array in case of failure. |
+| data.results | Array containing a single [reportees object](#reports-to-object-structure) in the case of success. Empty array in case of failure. |
 
-### Hierarchy Object Structure
+### Reports To Object Structure
 **Ideal Response**
 ```json
 {  
