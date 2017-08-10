@@ -4,7 +4,7 @@ This API will allow setting hierarchy's
 ## setHierarchy():
   Purpose of introduce to this method is to set the user in the hierarchy.
 ```http
-POST /{{host}}/index.php?option=com_api&app=hierarchy&resource=hierarchy
+POST '{{host}}/index.php?option=com_api&app=hierarchy&resource=hierarchy'
 ```
 
 ## Request Params
