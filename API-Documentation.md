@@ -1,18 +1,18 @@
-This API will allow creating and reading comments
+This API will allow setting hierarchy's
 
-# Create new annotation (Comment)
+# Set Hierarchys
 ```http
 POST /index.php?option=com_api&app=hierarchy&resource=hierarchy
 ```
 
 ## Request Params
-| Param Name (new) | Deprecated | Mandatory | Comments |
-| ---------------- | ---------- | --------- |--------- |
-|  content_id      |            | YES`*`    | This annotation interact with this content id|
-| type             |            | YES       | E.g collaborator, reviewer|
-|   url            |            | YES`*`    | This refers to content|
-|   element        |            | YES`*`    | This refers to content|
-|   element_id     |            | YES`*`    | This refers to content |
+| Param Name       | Mandatory | Comments |
+| ---------------- | --------- |--------- |
+|  content_id      | YES`*`    | This annotation interact with this content id|
+| type             | YES       | E.g collaborator, reviewer|
+|   url            | YES`*`    | This refers to content|
+|   element        | YES`*`    | This refers to content|
+|   element_id     | YES`*`    | This refers to content |
 
 
 > (`*`)Note: 
