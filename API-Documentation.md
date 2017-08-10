@@ -24,9 +24,9 @@ POST /index.php?option=com_api&app=hierarchy&resource=hierarchy
 | -------------- | ------- |
 | success | true/false |
 | message | error message in case success is false  |
-| data.results | Array containing a single [Annotation Object](#annotation-object-structure) in case of success. Empty array in case of failure. |
+| data.results | Array containing a single [Hierarchy Object](#hierarchy-object-structure) in the case of success. Empty array in case of failure. |
 
-### Annotation Object Structure
+### Hierarchy Object Structure
 **Ideal Response**
 ```json
 {  
