@@ -147,19 +147,12 @@ GET /{{host}}/index.php?option=com_api&app=hierarchy&resource=hierarchy
 ```json
 {  
    "data":{  
-      "results":{  
-         "id":"",
-         "user_id":"",
-         "reports_to":"",
-         "context":"",
-         "context_id":"",
-         "created_by":"",
-         "modified_by":"",
-         "created_date":"",
-         "modified_date":"",
-         "state":"",
-         "note":""
-         }
+      "results":[
+              {"reports_to":"310"},
+              {"reports_to":"311"},
+              {"reports_to":"312"},
+              {"reports_to":"313"}
+             ]     
       }
    }
 }
