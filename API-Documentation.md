@@ -4,7 +4,7 @@ This API will allow setting hierarchy's
 ## setHierarchy():
   Purpose of introduce to this method is to set the user in the hierarchy.
 ```http
-POST /{{host}}/index.php?option=com_api&app=hierarchy&resource=hierarchy
+POST /{{host}}/index.php?option=com_api&format=raw&app=hierarchy&resource=sethierarchy
 ```
 
 ## Request Params
@@ -49,7 +49,7 @@ POST /{{host}}/index.php?option=com_api&app=hierarchy&resource=hierarchy
 ## getHierarchyTree():
   Purpose of introduce this method is to get the user’s hierarchy tree from all the integrations which return users object.
 ```http
-GET /{{host}}/index.php?option=com_api&app=hierarchy&resource=hierarchy
+GET /{{host}}/index.php?option=com_api&format=raw&app=hierarchy&resource=gethierarchytree
 ```
 
 ## Request Params
@@ -123,7 +123,7 @@ GET /{{host}}/index.php?option=com_api&app=hierarchy&resource=hierarchy
 ## getReportsTo():
   Purpose of introduce this method is to show the reportees(managers) in all the integrations which return reportees object.
 ```http
-GET /{{host}}/index.php?option=com_api&app=hierarchy&resource=hierarchy
+GET /{{host}}/index.php?option=com_api&format=raw&app=hierarchy&resource=getreportees
 ```
 
 ## Request Params
