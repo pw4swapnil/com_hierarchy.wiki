@@ -91,6 +91,55 @@ POST /{{host}}/index.php?option=com_api&format=raw&app=hierarchy&resource=sethie
 }
 ```
 
+**Flat-tree Response**
+```json
+{  
+   "data":{  
+      "results":[ 
+		   {
+	            "id": "",
+		    "user_id": "",
+		    "reports_to": "",
+		    "context": "",
+		    "context_id": "",
+		    "created_by": "",
+		    "modified_by": "",
+		    "created_date": "",
+		    "modified_date": "",
+		    "state": "",
+		    "note": ""
+		   },
+		   {
+		    "id": "",
+		    "user_id": "",
+		    "reports_to": "",
+		    "context": "",
+		    "context_id": "",
+		    "created_by": "",
+		    "modified_by": "",
+		    "created_date": "",
+		    "modified_date": "",
+		    "state": "",
+		    "note": ""
+		   },
+		   {
+		    "id": "",
+		    "user_id": "",
+		    "reports_to": "",
+		    "context": "",
+		    "context_id": "",
+		    "created_by": "",
+		    "modified_by": "",
+		    "created_date": "",
+		    "modified_date": "",
+		    "state": "",
+		    "note": ""
+		   }
+                ]
+          }
+   }
+}
+```
 # Get Hierarchy Tree
 ## getHierarchyTree():
   Purpose of introduce this method is to get the user’s hierarchy tree from all the integrations which return users object.
