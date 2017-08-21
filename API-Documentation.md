@@ -71,6 +71,72 @@ GET /{{host}}/index.php?option=com_api&format=raw&app=hierarchy&resource=gethier
 ### Hierarchy Tree Object Structure
 **Ideal Response**
 ```json
+[
+	{
+		"id": 1,
+		"name": "Parth",
+		"children": [
+		{
+			"id": 2,
+			"name": "Manoj",
+			"children": []
+		},
+		{
+			"id": 3,
+			"name": "Vijay",
+			"children": []
+		},
+		{
+			"id": 4,
+			"name": "Vaishali",
+			"children": [
+				{
+					"id": 5,
+					"name": "Swapnil",
+					"children": []
+				},
+				{
+					"id": 6,
+					"name": "Deepa",
+					"children": [
+						{
+							"id": 7,
+							"name": "Mayur",
+							"children": []
+						},
+						{
+							"id": 8,
+							"name": "Sneha",
+							"children": []
+						}
+				]
+				}
+			]
+		}
+		]
+	},
+	{
+		"id": 9,
+		"name": "Ashwin",
+		"children": [
+		{
+			"id": 10,
+			"name": "Amol G",
+			"children": []
+		},
+		{
+			"id": 11,
+			"name": "Gourav",
+			"children": []
+		},
+		{
+			"id": 12,
+			"name": "Nilesh",
+			"children": []
+		}
+		]
+	}
+]
 {  
    "data":{  
       "results":[ 
