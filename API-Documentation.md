@@ -43,100 +43,6 @@ POST /{{host}}/index.php?option=com_api&format=raw&app=hierarchy&resource=sethie
       },
    }
 }
-```
-
-# Get Hierarchy Tree
-## getHierarchyTree():
-  Purpose of introduce this method is to get the user’s hierarchy tree from all the integrations which return users object.
-```http
-GET /{{host}}/index.php?option=com_api&format=raw&app=hierarchy&resource=gethierarchytree
-```
-
-## Request Params
-| Param Name       | Mandatory | Comments |
-| ---------------- | --------- |--------- |
-| user_id          | YES       | This defines user Id|
-| context          | NO        | This refers to define the context. E.g 'com_jticketing.event'|
-| context_id       | NO        | This refers to define the context_id. E.g '5'|
-| level            | NO        | This will let you know the tree level. E.g. level-1|
-
-## Response
-
-| Response Param | Comment |
-| -------------- | ------- |
-| success | Boolean(true/false) |
-| message | Error message in case success is false  |
-| data.results | Array containing a single [hierarchy tree object](#hierarchy-tree-object-structure) in the case of success. Empty array in case of failure. |
-
-### Hierarchy Tree Object Structure
-**Ideal Response**
-```json
-[
- {
-  "id": 1,
-  "name": "Parth",
-  "children": [
-  {
-   "id": 2,
-   "name": "Manoj",
-   "children": []
-  },
-  {
-   "id": 3,
-   "name": "Vijay",
-   "children": []
-  },
-  {
-  "id": 4,
-  "name": "Vaishali",
-  "children": [
-   {
-    "id": 5,
-    "name": "Swapnil",
-    "children": []
-   },
-   {
-   "id": 6,
-   "name": "Deepa",
-   "children": [
-    {
-     "id": 7,
-     "name": "Mayur",
-     "children": []
-    },
-    {
-     "id": 8,
-     "name": "Sneha",
-     "children": []
-    }
-   ]
-   }
-  ]
-  }
-  ]
- },
- {
-  "id": 9,
-  "name": "Ashwin",
-  "children": [
-  {
-   "id": 10,
-   "name": "Amol G",
-   "children": []
-  },
-  {
-   "id": 11,
-   "name": "Gourav",
-   "children": []
-  },
-  {
-   "id": 12,
-   "name": "Nilesh",
-   "children": []
-  }
-  ]
- }
-]
 {  
    "data":{  
       "results":[ 
@@ -183,6 +89,100 @@ GET /{{host}}/index.php?option=com_api&format=raw&app=hierarchy&resource=gethier
           }
    }
 }
+```
+
+# Get Hierarchy Tree
+## getHierarchyTree():
+  Purpose of introduce this method is to get the user’s hierarchy tree from all the integrations which return users object.
+```http
+GET /{{host}}/index.php?option=com_api&format=raw&app=hierarchy&resource=gethierarchytree
+```
+
+## Request Params
+| Param Name       | Mandatory | Comments |
+| ---------------- | --------- |--------- |
+| user_id          | YES       | This defines user Id|
+| context          | NO        | This refers to define the context. E.g 'com_jticketing.event'|
+| context_id       | NO        | This refers to define the context_id. E.g '5'|
+| level            | NO        | This will let you know the tree level. E.g. level-1|
+
+## Response
+
+| Response Param | Comment |
+| -------------- | ------- |
+| success | Boolean(true/false) |
+| message | Error message in case success is false  |
+| data.results | Array containing a single [hierarchy tree object](#hierarchy-tree-object-structure) in the case of success. Empty array in case of failure. |
+
+### Hierarchy Tree Object Structure
+**Ideal Response**
+```json
+[
+ {
+  "id": ,
+  "name": "",
+  "children": [
+  {
+   "id": ,
+   "name": "",
+   "children": []
+  },
+  {
+   "id": ,
+   "name": "",
+   "children": []
+  },
+  {
+  "id": ,
+  "name": "",
+  "children": [
+   {
+    "id": ,
+    "name": "",
+    "children": []
+   },
+   {
+   "id": ,
+   "name": "",
+   "children": [
+    {
+     "id": ,
+     "name": "",
+     "children": []
+    },
+    {
+     "id": ,
+     "name": "",
+     "children": []
+    }
+   ]
+   }
+  ]
+  }
+  ]
+ },
+ {
+  "id": ,
+  "name": "",
+  "children": [
+  {
+   "id": ,
+   "name": "",
+   "children": []
+  },
+  {
+   "id": ,
+   "name": "Gourav",
+   "children": []
+  },
+  {
+   "id": ,
+   "name": "",
+   "children": []
+  }
+  ]
+ }
+]
 ```
 
 # Get Reportees(Managers)
