@@ -175,7 +175,7 @@ GET /{{host}}/index.php?option=com_api&format=raw&app=hierarchy&resource=gethier
   },
   {
    "id": ,
-   "name": "Gourav",
+   "name": "",
    "children": []
   },
   {
@@ -190,7 +190,7 @@ GET /{{host}}/index.php?option=com_api&format=raw&app=hierarchy&resource=gethier
 
 # Get Reportees(Managers)
 ## getReportsTo():
-  Purpose of introduce this method is to show the reportees(managers) in all the integrations which return reportees object.
+  Purpose of introduce this method is to show the Managers in all the integrations which return reportees object.
 ```http
 GET /{{host}}/index.php?option=com_api&format=raw&app=hierarchy&resource=getreportees
 ```
