@@ -3,14 +3,14 @@ This API will allow setting hierarchy's
 ## Set Hierarchy
   Purpose of introduce to this method is to set the user in the hierarchy.
 ```http
-POST /{{host}}/index.php?option=com_api&format=raw&app=hierarchy&resource=sethierarchy
+POST /{{host}}/index.php?option=com_api&format=raw&app=hierarchy&resource=hierarchy
 ```
 
 ### Request Params
 | Param Name       | Mandatory | Comments |
 | ---------------- | --------- |--------- |
 | user_id          | YES       | This defines user Id|
-| reports_to       | YES       | This will let you know the reportees|
+| reports_to       | YES       | This will let us know the managers|
 | context          | NO        | This refers to define the context. E.g 'com_jticketing.event'|
 | context_id       | NO        | This refers to define the context_id. E.g '5'|
 
@@ -96,7 +96,7 @@ POST /{{host}}/index.php?option=com_api&format=raw&app=hierarchy&resource=sethie
 ## Get Hierarchy Tree
   Purpose of introduce this method is to get the user’s hierarchy tree from all the integrations which return users object.
 ```http
-GET /{{host}}/index.php?option=com_api&format=raw&app=hierarchy&resource=gethierarchytree
+GET /{{host}}/index.php?option=com_api&format=raw&app=hierarchy&resource=hierarchy
 ```
 
 ### Request Params
@@ -123,9 +123,9 @@ GET /{{host}}/index.php?option=com_api&format=raw&app=hierarchy&resource=gethier
 ```
 
 ## Get Managers(getReportsTo)
-  Purpose of introduce this method is to show the Managers in all the integrations which return reportees object.
+  Purpose of introduce this method is to show the Managers in all the integrations which return managers object.
 ```http
-GET /{{host}}/index.php?option=com_api&format=raw&app=hierarchy&resource=getreportees
+GET /{{host}}/index.php?option=com_api&format=raw&app=hierarchy&resource=managers
 ```
 
 ### Request Params
@@ -141,7 +141,7 @@ GET /{{host}}/index.php?option=com_api&format=raw&app=hierarchy&resource=getrepo
 | -------------- | ------- |
 | success | Boolean(true/false) |
 | message | Error message in case success is false  |
-| data.results | Array containing a single [reportees object](#reports-to-object-structure) in the case of success. Empty array in case of failure. |
+| data.results | Array containing a single [managers object](#reports-to-object-structure) in the case of success. Empty array in case of failure. |
 
 ### Reports To Object Structure
 **Ideal Response**
