@@ -141,7 +141,7 @@ GET /{{host}}/index.php?option=com_api&format=raw&app=hierarchy&resource=manager
 | -------------- | ------- |
 | success | Boolean(true/false) |
 | message | Error message in case success is false  |
-| data.results | Array containing a single [managers object](#reports-to-object-structure) in the case of success. Empty array in case of failure. |
+| data.results | Array containing a single [manager object](#reports-to-object-structure) in the case of success. Empty array in case of failure. |
 
 ### Reports To Object Structure
 **Ideal Response**
