@@ -164,7 +164,6 @@ GET /{{host}}/index.php?option=com_api&format=raw&app=hierarchy&resource=hierarc
                 ]
           }
    }
-}
 ]
 ```
 
