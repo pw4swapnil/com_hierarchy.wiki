@@ -118,8 +118,7 @@ GET /{{host}}/index.php?option=com_api&format=raw&app=hierarchy&resource=hierarc
 ### Hierarchy Tree Object Structure
 **Ideal Response**
 ```json
-[
-{  
+[ 
    "data":{  
       "results":[ 
 		   {
@@ -163,7 +162,6 @@ GET /{{host}}/index.php?option=com_api&format=raw&app=hierarchy&resource=hierarc
 		   }
                 ]
           }
-   }
 ]
 ```
 
