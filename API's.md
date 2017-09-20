@@ -95,6 +95,7 @@ POST /{{host}}/index.php?option=com_api&format=raw&app=hierarchy&resource=hierar
 ```
 ## Get Hierarchy Tree
   Purpose of introduce this method is to get the user’s hierarchy tree from all the integrations which return users object.
+  By default it will return level-1 hierarchy tree. If we pass Level=0 then it will return whole tree of the logged in user.
 ```http
 GET /{{host}}/index.php?option=com_api&format=raw&app=hierarchy&resource=hierarchy
 ```
