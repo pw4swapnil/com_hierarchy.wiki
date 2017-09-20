@@ -11,8 +11,8 @@ POST /{{host}}/index.php?option=com_api&format=raw&app=hierarchy&resource=hierar
 | ---------------- | --------- |--------- |
 | user_id          | YES       | This defines user Id|
 | reports_to       | YES       | This will let us know the managers|
-| context          | NO        | This refers to define the context. E.g 'com_jticketing.event'|
-| context_id       | NO        | This refers to define the context_id. E.g '5'|
+| context          | NO        | This refers to define the context. e.g 'com_jticketing.event'|
+| context_id       | NO        | This refers to define the context_id. e.g '5'|
 
 ### Response
 
@@ -103,9 +103,9 @@ GET /{{host}}/index.php?option=com_api&format=raw&app=hierarchy&resource=hierarc
 | Param Name       | Mandatory | Comments |
 | ---------------- | --------- |--------- |
 | user_id          | YES       | This defines user Id|
-| context          | NO        | This refers to define the context. E.g 'com_jticketing.event'|
-| context_id       | NO        | This refers to define the context_id. E.g '5'|
-| level            | NO        | This will let you know the tree level. E.g. level-1|
+| context          | NO        | This refers to define the context. e.g 'com_jticketing.event'|
+| context_id       | NO        | This refers to define the context_id. e.g '5'|
+| level            | NO        | This will let us know the tree level. e.g level-1|
 
 ### Response
 
@@ -119,6 +119,52 @@ GET /{{host}}/index.php?option=com_api&format=raw&app=hierarchy&resource=hierarc
 **Ideal Response**
 ```json
 [
+{  
+   "data":{  
+      "results":[ 
+		   {
+	            "id": "",
+		    "user_id": "",
+		    "reports_to": "",
+		    "context": "",
+		    "context_id": "",
+		    "created_by": "",
+		    "modified_by": "",
+		    "created_date": "",
+		    "modified_date": "",
+		    "state": "",
+		    "note": ""
+		   },
+		   {
+		    "id": "",
+		    "user_id": "",
+		    "reports_to": "",
+		    "context": "",
+		    "context_id": "",
+		    "created_by": "",
+		    "modified_by": "",
+		    "created_date": "",
+		    "modified_date": "",
+		    "state": "",
+		    "note": ""
+		   },
+		   {
+		    "id": "",
+		    "user_id": "",
+		    "reports_to": "",
+		    "context": "",
+		    "context_id": "",
+		    "created_by": "",
+		    "modified_by": "",
+		    "created_date": "",
+		    "modified_date": "",
+		    "state": "",
+		    "note": ""
+		   }
+                ]
+          }
+   }
+}
 ]
 ```
 
